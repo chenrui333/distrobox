@@ -1,0 +1,26 @@
+internal/cli/generate-entry.go
+  h_9df9c32c3f321d 29,66
+internal/selfpath/selfpath.go
+  h_9df9c32c3f321d 1-69
+internal/selfpath/selfpath_test.go
+  h_9df9c32c3f321d 1-54
+pkg/commands/generate_entry.go
+  h_9df9c32c3f321d 35,115
+pkg/config/config.go
+  h_9df9c32c3f321d 30-31,286
+pkg/containermanager/providers/docker.go
+  h_9df9c32c3f321d 37,873
+pkg/containermanager/providers/podman.go
+  h_9df9c32c3f321d 37,947
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57c304de50a94638971c0474eb80581cd077823d",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
