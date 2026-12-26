@@ -1,0 +1,14 @@
+internal/selfpath/selfpath.go
+  h_9df9c32c3f321d 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9fa9f4e32cb60fa8859e3dfe042e80972010cbcc",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
