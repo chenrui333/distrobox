@@ -1,0 +1,16 @@
+internal/executable/executable.go
+  h_9df9c32c3f321d 30-34,41-44,47-52,54
+internal/executable/executable_test.go
+  h_9df9c32c3f321d 20,23,25,30-31,34-74,76-80,82-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7e6ad4d0ba3c6f4dde342a1721f6bf8d11ee0c2c",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
